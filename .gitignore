@@ -99,6 +99,13 @@
 !18MeV_sin_terminar/
 !18MeV_sin_terminar/**
 
+sin_atenuador_18MeV
+
+!sin_atenuador_18MeV/
+!sin_atenuador_18MeV/**
+
+!sin_atenuador_19,5MeV/
+!sin_atenuador_19,5MeV/**
 
 # Permitir archivos importantes
 !.gitignore
