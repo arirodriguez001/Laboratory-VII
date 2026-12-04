@@ -1,0 +1,279 @@
+
+Plantilla DCAP (intelmpi) rev. 201812131110
+
+User limits:
+
+core file size          (blocks, -c) 0
+data seg size           (kbytes, -d) unlimited
+scheduling priority             (-e) 0
+file size               (blocks, -f) unlimited
+pending signals                 (-i) 1538526
+max locked memory       (kbytes, -l) unlimited
+max memory size         (kbytes, -m) 33554432
+open files                      (-n) 1024
+pipe size            (512 bytes, -p) 8
+POSIX message queues     (bytes, -q) 819200
+real-time priority              (-r) 0
+stack size              (kbytes, -s) 10240
+cpu time               (seconds, -t) unlimited
+max user processes              (-u) 1024
+virtual memory          (kbytes, -v) unlimited
+file locks                      (-x) unlimited
+
+
+Slurm enviroment:
+
+SLURM_JOBID             =  79039
+SLURM_JOB_NAME          =  sin_atenuador
+SLURM_JOB_NODELIST      =  compute-1-8
+SLURM_JOB_PARTITION     =  COMPARTIDA
+SLURM_JOB_ACCOUNT       =  compartida
+SLURM_MEM_PER_CPU       =  1024
+SLURM_MEM_PER_NODE      = 
+SLURM_ARRAY_JOB_ID      = 
+SLURM_ARRAY_TASK_ID     = 
+SLURMTMPDIR             = 
+SLURM_RESTART_COUNT     = 
+SLURM_TASKS_PER_NODE    =  32
+SLURM_NTASKS            =  32
+SLURM_NTASKS_PER_CORE   = 
+SLURM_NTASKS_PER_NODE   = 
+SLURM_NTASKS_PER_SOCKET = 
+SLURM_JOB_NUM_NODES     =  1
+SLURM_NNODES            =  1
+SLURM_CPUS_PER_TASK     = 
+SLURM_NPROCS            =  32
+SLURM_SUBMIT_DIR        =  /share/gidans/sebastiangossio/ej_PHITS/haz_vertical/sin_atenuador
+SLURM_SUBMIT_HOST       =  login-0-0.local
+SLURM_CPU_FREQ_REQ      =  High
+NUM_PROCS = 32
+NUM_NODES = 1
+
+
+pwd: /share/gidans/sebastiangossio/ej_PHITS/haz_vertical/sin_atenuador
+-np which mpiexec: 
+/share/apps/intel/impi/5.0.3.048/intel64/bin/mpiexec
+LD_LIBRARY_PATH: /share/apps/intel/impi/5.0.3.048/intel64/lib:/share/apps/intel/composer_xe_2015.3.187/mpirt/lib/intel64:/share/apps/intel/composer_xe_2015.3.187/ipp/../compiler/lib/intel64:/share/apps/intel/composer_xe_2015.3.187/ipp/lib/intel64:/share/apps/intel/composer_xe_2015.3.187/ipp/tools/intel64/perfsys:/share/apps/intel/composer_xe_2015.3.187/compiler/lib/intel64:/share/apps/intel/composer_xe_2015.3.187/mkl/lib/intel64:/share/apps/intel/composer_xe_2015.3.187/tbb/lib/intel64/gcc4.4:/share/apps/intel/composer_xe_2015.3.187/debugger/libipt/intel64/lib:/usr/local/lib:/opt/python/lib
+BEGIN MPI RUN started date-time: 2026-08-26T14:40:21-0300
+
+
+srun --verbose -n 32 /share/gidans/sebastiangossio/Programas/PIHTS-IFORT/phits/phits_LinIfort_MPI
+Program is started                on 2026/08/26 at 14h 40m 22s
+Initialization is completed          on 2026/08/26 at 14h 40m 52s
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=    11
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=    14
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=    16
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=    22
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=    23
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=    26
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=     1
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=     2
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=     3
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=     4
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=     5
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=     6
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=     7
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=     8
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=     9
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=    10
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=    13
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=    15
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=    17
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=    18
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=    19
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=    20
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=    21
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=    24
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=    25
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=    27
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=    28
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=    29
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=    30
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=    31
+bat[     1] ncas=      10001. : date= 2026-08-26 : time= 14h 45m 46s: pe=    12
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=     1
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=     2
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=     3
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=     4
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=     5
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=     6
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=     7
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=     8
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=     9
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=    10
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=    11
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=    12
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=    13
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=    14
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=    15
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=    16
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=    17
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=    18
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=    19
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=    20
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=    21
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=    22
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=    23
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=    24
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=    25
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=    26
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=    27
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=    28
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=    29
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=    30
+bat[     2] ncas=      20002. : date= 2026-08-26 : time= 14h 50m 57s: pe=    31
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=     1
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=     2
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=     3
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=     4
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=     5
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=     6
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=     7
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=     8
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=     9
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=    10
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=    11
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=    12
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=    13
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=    14
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=    15
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=    16
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=    17
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=    18
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=    19
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=    20
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=    21
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=    22
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=    23
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=    24
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=    25
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=    26
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=    27
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=    28
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=    29
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=    30
+bat[     3] ncas=      30003. : date= 2026-08-26 : time= 14h 56m 08s: pe=    31
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=     1
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=     2
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=     3
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=     4
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=     5
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=     6
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=     7
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=     8
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=     9
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=    10
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=    11
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=    12
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=    13
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=    14
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=    15
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=    16
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=    17
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=    18
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=    19
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=    20
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=    21
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=    22
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=    23
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=    24
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=    25
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=    26
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=    27
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=    28
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=    29
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=    30
+bat[     4] ncas=      40004. : date= 2026-08-26 : time= 15h 01m 19s: pe=    31
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=     1
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=     2
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=     3
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=     4
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=     5
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=     6
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=     7
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=     8
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=     9
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=    10
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=    11
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=    12
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=    13
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=    14
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=    15
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=    16
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=    17
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=    18
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=    19
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=    20
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=    21
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=    22
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=    23
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=    24
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=    25
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=    26
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=    27
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=    28
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=    29
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=    30
+bat[     5] ncas=      50005. : date= 2026-08-26 : time= 15h 06m 29s: pe=    31
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=     1
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=     2
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=     3
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=     4
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=     5
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=     6
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=     7
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=     8
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=     9
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=    10
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=    11
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=    12
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=    13
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=    14
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=    15
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=    16
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=    17
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=    18
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=    19
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=    20
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=    21
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=    22
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=    23
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=    24
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=    25
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=    26
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=    27
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=    28
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=    29
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=    30
+bat[     6] ncas=      60006. : date= 2026-08-26 : time= 15h 11m 40s: pe=    31
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=     1
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=     2
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=     3
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=     4
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=     5
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=     6
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=     7
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=     8
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=     9
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=    10
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=    11
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=    12
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=    13
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=    14
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=    15
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=    16
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=    17
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=    18
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=    19
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=    20
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=    21
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=    22
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=    23
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=    24
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=    25
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=    26
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=    27
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=    28
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=    29
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=    30
+bat[     7] ncas=      70007. : date= 2026-08-26 : time= 15h 16m 54s: pe=    31

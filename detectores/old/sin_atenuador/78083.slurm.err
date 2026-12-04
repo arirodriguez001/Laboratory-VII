@@ -1,0 +1,748 @@
+srun: defined options for program `srun'
+srun: --------------- ---------------------
+srun: user           : `sebastiangossio'
+srun: uid            : 10149
+srun: gid            : 10149
+srun: cwd            : /share/gidans/sebastiangossio/ej_PHITS/haz_vertical/sin_atenuador
+srun: ntasks         : 32 (set)
+srun: nodes          : 1 (set)
+srun: jobid          : 78083 (default)
+srun: partition      : default
+srun: profile        : `NotSet'
+srun: job name       : `sin_atenuador'
+srun: reservation    : `(null)'
+srun: burst_buffer   : `(null)'
+srun: wckey          : `(null)'
+srun: cpu_freq_min   : 4294967294
+srun: cpu_freq_max   : 2147483651
+srun: cpu_freq_gov   : 4294967294
+srun: switches       : -1
+srun: wait-for-switches : -1
+srun: distribution   : unknown
+srun: cpu_bind       : default
+srun: mem_bind       : default
+srun: verbose        : 1
+srun: slurmd_debug   : 0
+srun: immediate      : false
+srun: label output   : false
+srun: unbuffered IO  : false
+srun: overcommit     : false
+srun: threads        : 60
+srun: checkpoint_dir : /var/spool/slurm.checkpoint
+srun: wait           : 60
+srun: nice           : -2
+srun: account        : (null)
+srun: comment        : (null)
+srun: dependency     : (null)
+srun: exclusive      : false
+srun: bcast          : false
+srun: qos            : (null)
+srun: constraints    : mem-per-cpu=1024M 
+srun: geometry       : (null)
+srun: reboot         : yes
+srun: rotate         : no
+srun: preserve_env   : false
+srun: network        : (null)
+srun: propagate      : NONE
+srun: prolog         : (null)
+srun: epilog         : (null)
+srun: mail_type      : NONE
+srun: mail_user      : (null)
+srun: task_prolog    : (null)
+srun: task_epilog    : (null)
+srun: multi_prog     : no
+srun: sockets-per-node  : -2
+srun: cores-per-socket  : -2
+srun: threads-per-core  : -2
+srun: ntasks-per-node   : -2
+srun: ntasks-per-socket : -2
+srun: ntasks-per-core   : -2
+srun: plane_size        : 4294967294
+srun: core-spec         : NA
+srun: power             : 
+srun: remote command    : `/share/gidans/sebastiangossio/Programas/PIHTS-IFORT/phits/phits_LinIfort_MPI'
+srun: launching 78083.2 on host compute-0-5, 32 tasks: [0-31]
+srun: route default plugin loaded
+srun: Node compute-0-5, 32 tasks started
+srun: Sent KVS info to 1 nodes, up to 32 tasks per node
+srun: Sent KVS info to 1 nodes, up to 32 tasks per node
+srun: Sent KVS info to 1 nodes, up to 32 tasks per node
+srun: Sent KVS info to 1 nodes, up to 32 tasks per node
+srun: Complete job step 78083.2 received
+srun: Job step aborted: Waiting up to 62 seconds for job step to finish.
+srun: got SIGCONT
+slurmstepd: error: *** STEP 78083.2 ON compute-0-5 CANCELLED AT 2026-06-16T17:51:09 ***
+slurmstepd: error: *** JOB 78083 ON compute-0-5 CANCELLED AT 2026-06-16T17:51:09 ***
+srun: forcing job termination
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000137D8B3  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000013650A6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000136302C  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000138FAB2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000C2D74C  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000010C2B93  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000751A02  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060F77C  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006ABAE9  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A7DE8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007F1DA28E897E  Unknown               Unknown  Unknown
+libmpi.so.12       00007F1DA2B3636C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007F1DA25C07B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007F652D83BCC5  Unknown               Unknown  Unknown
+libmpi.so.12       00007F652DA8936C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007F652D5137B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007FF17BBF89EF  Unknown               Unknown  Unknown
+libmpi.so.12       00007FF17BE4636C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007FF17B8D07B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007FC0A3DF70E7  Unknown               Unknown  Unknown
+libmpi.so.12       00007FC0A3DF19CA  Unknown               Unknown  Unknown
+libmpi.so.12       00007FC0A403F36C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007FC0A3AC97B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007FD3E5BA097E  Unknown               Unknown  Unknown
+libmpi.so.12       00007FD3E5DEE36C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007FD3E58787B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007F89B58420D7  Unknown               Unknown  Unknown
+libmpi.so.12       00007F89B583C9CA  Unknown               Unknown  Unknown
+libmpi.so.12       00007F89B5A8A36C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007F89B55147B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007FC429A48DAD  Unknown               Unknown  Unknown
+libmpi.so.12       00007FC429A439CA  Unknown               Unknown  Unknown
+libmpi.so.12       00007FC429C9136C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007FC42971B7B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007FCDB49270E5  Unknown               Unknown  Unknown
+libmpi.so.12       00007FCDB49219CA  Unknown               Unknown  Unknown
+libmpi.so.12       00007FCDB4B6F36C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007FCDB45F97B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007F54184EF0A2  Unknown               Unknown  Unknown
+libmpi.so.12       00007F541833B038  Unknown               Unknown  Unknown
+libmpi.so.12       00007F541858836C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007F54180127B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007F70560220E7  Unknown               Unknown  Unknown
+libmpi.so.12       00007F705601C9CA  Unknown               Unknown  Unknown
+libmpi.so.12       00007F705626A36C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007F7055CF47B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007F157E5410E7  Unknown               Unknown  Unknown
+libmpi.so.12       00007F157E53B9CA  Unknown               Unknown  Unknown
+libmpi.so.12       00007F157E78936C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007F157E2137B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007F1564F5F0FF  Unknown               Unknown  Unknown
+libmpi.so.12       00007F1564F599CA  Unknown               Unknown  Unknown
+libmpi.so.12       00007F15651A736C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007F1564C317B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007F66E243997E  Unknown               Unknown  Unknown
+libmpi.so.12       00007F66E268736C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007F66E21117B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007FB13BA5F43D  Unknown               Unknown  Unknown
+libmpi.so.12       00007FB13BA599CA  Unknown               Unknown  Unknown
+libmpi.so.12       00007FB13BCA736C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007FB13B7317B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007F68952B40E7  Unknown               Unknown  Unknown
+libmpi.so.12       00007F68952AE9CA  Unknown               Unknown  Unknown
+libmpi.so.12       00007F68954FC36C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007F6894F867B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007F6F4B2CFDAD  Unknown               Unknown  Unknown
+libmpi.so.12       00007F6F4B2CA9CA  Unknown               Unknown  Unknown
+libmpi.so.12       00007F6F4B51836C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007F6F4AFA27B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007F63D1C890E7  Unknown               Unknown  Unknown
+libmpi.so.12       00007F63D1C839CA  Unknown               Unknown  Unknown
+libmpi.so.12       00007F63D1ED136C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007F63D195B7B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007F2A74BE90E5  Unknown               Unknown  Unknown
+libmpi.so.12       00007F2A74BE39CA  Unknown               Unknown  Unknown
+libmpi.so.12       00007F2A74E3136C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007F2A748BB7B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007FB6D3AD80E7  Unknown               Unknown  Unknown
+libmpi.so.12       00007FB6D3AD29CA  Unknown               Unknown  Unknown
+libmpi.so.12       00007FB6D3D2036C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007FB6D37AA7B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007F59D91290DA  Unknown               Unknown  Unknown
+libmpi.so.12       00007F59D91239CA  Unknown               Unknown  Unknown
+libmpi.so.12       00007F59D937136C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007F59D8DFB7B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007F356A8730DA  Unknown               Unknown  Unknown
+libmpi.so.12       00007F356A86D9CA  Unknown               Unknown  Unknown
+libmpi.so.12       00007F356AABB36C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007F356A5457B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007F9F13E230E7  Unknown               Unknown  Unknown
+libmpi.so.12       00007F9F13E1D9CA  Unknown               Unknown  Unknown
+libmpi.so.12       00007F9F1406B36C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007F9F13AF57B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007F724F8130E7  Unknown               Unknown  Unknown
+libmpi.so.12       00007F724F80D9CA  Unknown               Unknown  Unknown
+libmpi.so.12       00007F724FA5B36C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007F724F4E57B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007F36BABBD0E7  Unknown               Unknown  Unknown
+libmpi.so.12       00007F36BABB79CA  Unknown               Unknown  Unknown
+libmpi.so.12       00007F36BAE0536C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007F36BA88F7B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007F08A49690E5  Unknown               Unknown  Unknown
+libmpi.so.12       00007F08A49639CA  Unknown               Unknown  Unknown
+libmpi.so.12       00007F08A4BB136C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007F08A463B7B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007F59D2FFCCE6  Unknown               Unknown  Unknown
+libmpi.so.12       00007F59D2FF79CA  Unknown               Unknown  Unknown
+libmpi.so.12       00007F59D324536C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007F59D2CCF7B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007FAD5F7B50E5  Unknown               Unknown  Unknown
+libmpi.so.12       00007FAD5F7AF9CA  Unknown               Unknown  Unknown
+libmpi.so.12       00007FAD5F9FD36C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007FAD5F4877B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007F76A27F6D17  Unknown               Unknown  Unknown
+libmpi.so.12       00007F76A27F19CA  Unknown               Unknown  Unknown
+libmpi.so.12       00007F76A2A3F36C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007F76A24C97B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007FE1B6D081D9  Unknown               Unknown  Unknown
+libmpi.so.12       00007FE1B6D029CA  Unknown               Unknown  Unknown
+libmpi.so.12       00007FE1B6F5036C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007FE1B69DA7B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007F68D855E0E1  Unknown               Unknown  Unknown
+libmpi.so.12       00007F68D85589CA  Unknown               Unknown  Unknown
+libmpi.so.12       00007F68D87A636C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007F68D82307B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+phits_LinIfort_MP  000000000211BFE1  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000211A737  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208D0E4  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000208CEF6  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202193F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000202A7DB  Unknown               Unknown  Unknown
+libpthread.so.0    0000003033C0F7E0  Unknown               Unknown  Unknown
+libmpi.so.12       00007FC3993C10E7  Unknown               Unknown  Unknown
+libmpi.so.12       00007FC3993BB9CA  Unknown               Unknown  Unknown
+libmpi.so.12       00007FC39960936C  Unknown               Unknown  Unknown
+libmpifort.so.12   00007FC3990937B2  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000196BD0F  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000007144BB  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000060E6C8  Unknown               Unknown  Unknown
+phits_LinIfort_MP  00000000006A8134  Unknown               Unknown  Unknown
+phits_LinIfort_MP  000000000143A63E  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404C7E  Unknown               Unknown  Unknown
+libc.so.6          000000303341ED1D  Unknown               Unknown  Unknown
+phits_LinIfort_MP  0000000000404B89  Unknown               Unknown  Unknown
+srun: Received task exit notification for 32 tasks (status=0x0100).
+srun: error: compute-0-5: tasks 0-31: Exited with exit code 1
+srun: First task exited. Terminating job in 60s.

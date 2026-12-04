@@ -93,6 +93,12 @@
 !sin_atenuador_18MeV_(sin finalizar)/
 !sin_atenuador_18MeV_(sin finalizar)/**
 
+!detectores/
+!detectores/**
+
+!18MeV_sin_terminar/
+!18MeV_sin_terminar/**
+
 
 # Permitir archivos importantes
 !.gitignore
