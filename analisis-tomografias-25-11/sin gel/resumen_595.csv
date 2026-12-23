@@ -1,0 +1,5 @@
+﻿Resultado;S_mm;k;i_inicial;i_final;Altura_aparente_mm;Estadistico
+Corte;34,0;68;65;79;2,011019;Mediana de 15 posiciones
+Corte;40,5;81;65;79;1,620310;Mediana de 15 posiciones
+Corte;47,0;94;65;79;1,816200;Mediana de 15 posiciones
+Promedio;;;65;79;1,815843;Media aritmética de las tres medianas
