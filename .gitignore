@@ -107,6 +107,9 @@ sin_atenuador_18MeV
 !sin_atenuador_19,5MeV/
 !sin_atenuador_19,5MeV/**
 
+!analisis-tomografias-25-11/
+!analisis-tomografias-25-11/**
+
 # Permitir archivos importantes
 !.gitignore
 !README.md
