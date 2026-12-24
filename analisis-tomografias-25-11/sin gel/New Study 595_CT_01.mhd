@@ -1,0 +1,12 @@
+ObjectType = Image
+NDims = 3
+BinaryData = True
+BinaryDataByteOrderMSB = False
+CompressedData = False
+TransformMatrix = 1 0 0 0 1 0 0 0 1
+Offset = 0 0 0
+ElementSpacing = 0.5 0.5 0.5
+DimSize = 144 144 365
+ElementType = MET_FLOAT
+HeaderSize = 0
+ElementDataFile = New Study 595_CT_01.img
