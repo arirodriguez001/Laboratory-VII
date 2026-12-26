@@ -113,3 +113,7 @@ sin_atenuador_18MeV
 # Permitir archivos importantes
 !.gitignore
 !README.md
+*.raw
+*.img
+__pycache__/
+*.pyc
